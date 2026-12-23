@@ -2,10 +2,11 @@
 Contributors: joedolson
 Donate link: http://www.joedolson.com/donate/
 Tags: wpcf7, contact form 7, accessibility, wcag, a11y
-Requires at least: 6.6
-Tested up to: 7.1
+Requires at least: 6.7
+Tested up to: 7.2
 License: GPLv2 or later
 Text Domain: contact-form-7-accessible-defaults
+Requires Plugins: contact-form-7
 Stable tag: 1.1.10
 
 Replaces the default Contact Form 7 form with an accessible equivalent and provides a suite of selectable base forms.
