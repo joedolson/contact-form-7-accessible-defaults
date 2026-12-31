@@ -56,3 +56,4 @@ src/todo.txt
 src/.idea/php.xml
 src/.idea/workspace.xml
 vendor/*
+node_modules/
